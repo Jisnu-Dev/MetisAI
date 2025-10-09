@@ -103,6 +103,20 @@ export default function DemoPage() {
               >
                 Model Performance
               </button>
+              <button 
+                onClick={() => {
+                  // Handle download sample database functionality
+                  const link = document.createElement('a');
+                  link.href = '/steel.zolca';
+                  link.download = 'steel.zolca';
+                  document.body.appendChild(link);
+                  link.click();
+                  document.body.removeChild(link);
+                }}
+                className="ml-4 text-sm text-gray-600 hover:text-gray-900 transition-colors px-3 py-1 rounded hover:bg-gray-100"
+              >
+                Download sample database
+              </button>
             </div>
             
             {/* Profile Icon */}
